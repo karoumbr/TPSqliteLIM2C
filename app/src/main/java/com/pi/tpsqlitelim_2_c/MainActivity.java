@@ -45,10 +45,17 @@ public class MainActivity extends AppCompatActivity {
         btnSeConnecter = findViewById(R.id.btnSeConnecter);
         btnEnregistrer = findViewById(R.id.btnEnregistrer);
         btnMPOublie= findViewById(R.id.btnMPOublie);
-        edtLogin= findViewById(R.id.edtLogin);
-        edtMP= findViewById(R.id.edtMP);
+        edtLogin= findViewById(R.id.edtLoginE);
+        edtMP= findViewById(R.id.edtMPE);
         txtMessage = findViewById(R.id.txtMessage);
 
+        btnEnregistrer.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent i = new Intent(getApplicationContext(),EnregistrementActivity.class);
+                startActivity(i);
+            }
+        });
         btnSeConnecter.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {

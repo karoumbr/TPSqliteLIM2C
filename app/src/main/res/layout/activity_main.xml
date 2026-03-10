@@ -25,7 +25,7 @@
         android:layout_marginEnd="44dp"
         android:text="Se Connecter"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/edtMP" />
+        app:layout_constraintTop_toBottomOf="@+id/edtMPE" />
 
     <Button
         android:id="@+id/btnMPOublie"
@@ -41,7 +41,7 @@
         app:layout_constraintTop_toBottomOf="@+id/btnSeConnecter" />
 
     <EditText
-        android:id="@+id/edtMP"
+        android:id="@+id/edtMPE"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
@@ -50,10 +50,10 @@
         android:inputType="textPassword"
         android:text="123456"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/edtLogin" />
+        app:layout_constraintTop_toBottomOf="@+id/edtLoginE" />
 
     <EditText
-        android:id="@+id/edtLogin"
+        android:id="@+id/edtLoginE"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="124dp"
@@ -72,7 +72,7 @@
         android:layout_marginStart="60dp"
         android:layout_marginTop="140dp"
         android:text="Identifiant"
-        app:layout_constraintEnd_toStartOf="@+id/edtLogin"
+        app:layout_constraintEnd_toStartOf="@+id/edtLoginE"
         app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -84,7 +84,7 @@
         android:layout_marginStart="36dp"
         android:layout_marginTop="28dp"
         android:text="Mot de passe"
-        app:layout_constraintEnd_toStartOf="@+id/edtMP"
+        app:layout_constraintEnd_toStartOf="@+id/edtMPE"
         app:layout_constraintHorizontal_bias="0.058"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView" />
